@@ -1,0 +1,25 @@
+:root {
+  /* Clinical Editorial Light Mode Surface & Border Tokens */
+  --bg-page: #FAF8F5;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F2EFE9;
+  --border-subtle: #E5E0D5;
+
+  /* Deep Clinical Emerald Primary */
+  --clinical-teal-50: #F0FDFA;
+  --clinical-teal-100: #CCFBF1;
+  --clinical-teal-600: #0D9488;
+  --clinical-teal-700: #0F4C3A;
+  --clinical-teal-800: #0B3B2D;
+
+  /* Action Blue & Status Accents */
+  --clinical-blue-700: #1D4ED8;
+  --status-success: #047857;
+  --status-warning: #B45309;
+  --status-danger: #B91C1C;
+
+  /* Typography */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+}

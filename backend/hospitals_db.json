@@ -1,0 +1,841 @@
+[
+  {
+    "name": "Helios Hospitals",
+    "address": "Thiruvanmiyur, Chennai",
+    "lat": 12.987317156532939,
+    "lng": 80.25546244492995,
+    "specialties": [
+      "General medicine",
+      "OPD"
+    ],
+    "emergency_capable": false,
+    "rating": 4.8,
+    "contact_number": "+91 44 2925 2740"
+  },
+  {
+    "name": "RM Noble Hospital",
+    "address": "Srinivasapuram, Thiruvanmiyur, Chennai",
+    "lat": 12.98551292627942,
+    "lng": 80.26753490182266,
+    "specialties": [
+      "General medicine",
+      "surgery",
+      "obstetrics",
+      "paediatrics"
+    ],
+    "emergency_capable": false,
+    "rating": 4.6,
+    "contact_number": "+91 44 4174 5240"
+  },
+  {
+    "name": "Vasantha Hospital",
+    "address": "Thiruvanmiyur, Chennai",
+    "lat": 12.982257458772416,
+    "lng": 80.25703306829455,
+    "specialties": [
+      "General medicine",
+      "OPD"
+    ],
+    "emergency_capable": false,
+    "rating": 4.5,
+    "contact_number": "+91 44 3323 7891"
+  },
+  {
+    "name": "MGM Malar Hospital",
+    "address": "Adyar, Chennai",
+    "lat": 13.00232987517772,
+    "lng": 80.25838294632736,
+    "specialties": [
+      "Cardiology",
+      "cardiac surgery",
+      "neurology",
+      "orthopaedics",
+      "nephrology",
+      "emergency"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 2742 1417"
+  },
+  {
+    "name": "Cancer Institute (WIA)",
+    "address": "Adyar, Chennai",
+    "lat": 13.00814246028236,
+    "lng": 80.25454022375033,
+    "specialties": [
+      "Medical",
+      "surgical and radiation oncology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.0,
+    "contact_number": "+91 44 3446 8684"
+  },
+  {
+    "name": "Prashanth Hospitals",
+    "address": "Velachery, Chennai",
+    "lat": 12.98193599446621,
+    "lng": 80.21659546661695,
+    "specialties": [
+      "Multispecialty",
+      "fertility",
+      "obstetrics",
+      "neonatology",
+      "orthopaedics",
+      "gastroenterology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 3395 9923"
+  },
+  {
+    "name": "Bloom Hospital",
+    "address": "Velachery, Chennai",
+    "lat": 12.977293907696001,
+    "lng": 80.2236078063866,
+    "specialties": [
+      "Multispecialty",
+      "obstetrics",
+      "paediatrics",
+      "general medicine"
+    ],
+    "emergency_capable": true,
+    "rating": 4.0,
+    "contact_number": "+91 44 3432 3401"
+  },
+  {
+    "name": "Billroth Hospitals",
+    "address": "Raja Annamalaipuram, Chennai",
+    "lat": 13.019027541889551,
+    "lng": 80.26733168641192,
+    "specialties": [
+      "Multispecialty",
+      "cardiology",
+      "orthopaedics",
+      "gastroenterology",
+      "women\u2019s health"
+    ],
+    "emergency_capable": true,
+    "rating": 4.3,
+    "contact_number": "+91 44 2298 4516"
+  },
+  {
+    "name": "Kauvery Hospital",
+    "address": "Alwarpet, Chennai",
+    "lat": 13.031148908227701,
+    "lng": 80.25677183644501,
+    "specialties": [
+      "Cardiac sciences",
+      "neurology",
+      "oncology",
+      "gastroenterology",
+      "mother and child care"
+    ],
+    "emergency_capable": true,
+    "rating": 4.4,
+    "contact_number": "+91 44 2790 5371"
+  },
+  {
+    "name": "CSI Kalyani Hospital",
+    "address": "Mylapore, Chennai",
+    "lat": 13.030066253250771,
+    "lng": 80.26048713756511,
+    "specialties": [
+      "General medicine",
+      "surgery",
+      "obstetrics",
+      "paediatrics",
+      "orthopaedics"
+    ],
+    "emergency_capable": false,
+    "rating": 4.7,
+    "contact_number": "+91 44 4019 3190"
+  },
+  {
+    "name": "Kauvery Hospital",
+    "address": "Mylapore, Chennai",
+    "lat": 13.037040492340092,
+    "lng": 80.25648848655094,
+    "specialties": [
+      "Multispecialty",
+      "ICU",
+      "emergency",
+      "medicine",
+      "surgery"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 4026 3124"
+  },
+  {
+    "name": "Madras ENT Research Foundation",
+    "address": "RA Puram, Chennai",
+    "lat": 13.023872940844226,
+    "lng": 80.2653039056793,
+    "specialties": [
+      "ENT",
+      "audiology",
+      "head and neck surgery"
+    ],
+    "emergency_capable": false,
+    "rating": 4.0,
+    "contact_number": "+91 44 2611 9316"
+  },
+  {
+    "name": "Government Kasturba Gandhi Hospital for Women and Children",
+    "address": "Triplicane, Chennai",
+    "lat": 13.057076348958043,
+    "lng": 80.27606173248526,
+    "specialties": [
+      "Obstetrics",
+      "gynaecology",
+      "neonatology",
+      "paediatrics"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 4398 1672"
+  },
+  {
+    "name": "Madras Heart Centre",
+    "address": "T Nagar / Nungambakkam, Chennai",
+    "lat": 13.043958494458453,
+    "lng": 80.24085559810973,
+    "specialties": [
+      "Cardiology",
+      "cardiothoracic surgery",
+      "vascular surgery",
+      "surgical gastroenterology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.5,
+    "contact_number": "+91 44 4716 3019"
+  },
+  {
+    "name": "Medway Heart Institute",
+    "address": "T Nagar, Chennai",
+    "lat": 13.034258037077834,
+    "lng": 80.23059830767909,
+    "specialties": [
+      "Cardiology",
+      "cardiac surgery",
+      "critical care"
+    ],
+    "emergency_capable": true,
+    "rating": 4.0,
+    "contact_number": "+91 44 4286 8321"
+  },
+  {
+    "name": "Murugan Hospitals",
+    "address": "T Nagar, Chennai",
+    "lat": 13.037900461057317,
+    "lng": 80.23599627732206,
+    "specialties": [
+      "Multispecialty",
+      "orthopaedics",
+      "neurology",
+      "gastroenterology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.7,
+    "contact_number": "+91 44 4166 1288"
+  },
+  {
+    "name": "SCARF",
+    "address": "Tharamani, Chennai",
+    "lat": 12.988168477773607,
+    "lng": 80.23975218226536,
+    "specialties": [
+      "Psychiatry",
+      "rehabilitation",
+      "counselling"
+    ],
+    "emergency_capable": false,
+    "rating": 4.1,
+    "contact_number": "+91 44 2476 4785"
+  },
+  {
+    "name": "Government Royapettah Hospital",
+    "address": "Royapettah, Chennai",
+    "lat": 13.050289250528369,
+    "lng": 80.26621391271216,
+    "specialties": [
+      "Medicine",
+      "surgery",
+      "trauma",
+      "orthopaedics"
+    ],
+    "emergency_capable": true,
+    "rating": 4.5,
+    "contact_number": "+91 44 4604 2781"
+  },
+  {
+    "name": "Dr. Mehta\u2019s Hospital",
+    "address": "Chetpet, Chennai",
+    "lat": 13.076776568585075,
+    "lng": 80.23839790552339,
+    "specialties": [
+      "Cardiology",
+      "neurology",
+      "orthopaedics",
+      "gastroenterology",
+      "emergency"
+    ],
+    "emergency_capable": true,
+    "rating": 4.5,
+    "contact_number": "+91 44 2193 6814"
+  },
+  {
+    "name": "Sankara Nethralaya",
+    "address": "Nungambakkam, Chennai",
+    "lat": 13.056378200613683,
+    "lng": 80.2420676386054,
+    "specialties": [
+      "Eye care",
+      "retina",
+      "cornea",
+      "glaucoma",
+      "paediatric ophthalmology"
+    ],
+    "emergency_capable": false,
+    "rating": 4.6,
+    "contact_number": "+91 44 2333 6545"
+  },
+  {
+    "name": "Kanchi Kamakoti CHILDS Trust Hospital",
+    "address": "Nungambakkam, Chennai",
+    "lat": 13.055641516367281,
+    "lng": 80.2386299507848,
+    "specialties": [
+      "Paediatrics",
+      "neonatology",
+      "PICU",
+      "paediatric surgery"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 3171 9550"
+  },
+  {
+    "name": "Apollo Hospitals",
+    "address": "Greams Road, Chennai",
+    "lat": 13.065584154598602,
+    "lng": 80.26883301325562,
+    "specialties": [
+      "Cardiology",
+      "neurology",
+      "oncology",
+      "orthopaedics",
+      "gastroenterology",
+      "critical care"
+    ],
+    "emergency_capable": true,
+    "rating": 4.2,
+    "contact_number": "+91 44 3395 6815"
+  },
+  {
+    "name": "Government Kilpauk Medical College Hospital",
+    "address": "Kilpauk, Chennai",
+    "lat": 13.077565248885225,
+    "lng": 80.24023556370203,
+    "specialties": [
+      "Trauma",
+      "medicine",
+      "surgery",
+      "orthopaedics",
+      "burns",
+      "neurology",
+      "paediatrics"
+    ],
+    "emergency_capable": true,
+    "rating": 4.5,
+    "contact_number": "+91 44 2801 8172"
+  },
+  {
+    "name": "Kumaran Hospital",
+    "address": "Kilpauk, Chennai",
+    "lat": 13.083049948319351,
+    "lng": 80.24228435432015,
+    "specialties": [
+      "Cardiology",
+      "neurology",
+      "orthopaedics",
+      "gastroenterology",
+      "emergency"
+    ],
+    "emergency_capable": true,
+    "rating": 4.1,
+    "contact_number": "+91 44 2365 8391"
+  },
+  {
+    "name": "Government General Hospital / RGGGH",
+    "address": "Park Town, Chennai",
+    "lat": 13.08142594524335,
+    "lng": 80.27562652145274,
+    "specialties": [
+      "Trauma",
+      "medicine",
+      "surgery",
+      "cardiology",
+      "neurology",
+      "nephrology",
+      "burns",
+      "ICU"
+    ],
+    "emergency_capable": true,
+    "rating": 4.4,
+    "contact_number": "+91 44 4147 2027"
+  },
+  {
+    "name": "SIMS Hospital",
+    "address": "Vadapalani, Chennai",
+    "lat": 13.052253724431473,
+    "lng": 80.21195421524892,
+    "specialties": [
+      "Cardiac sciences",
+      "neurosciences",
+      "orthopaedics",
+      "oncology",
+      "transplant",
+      "emergency"
+    ],
+    "emergency_capable": true,
+    "rating": 4.5,
+    "contact_number": "+91 44 3461 1200"
+  },
+  {
+    "name": "Billroth Hospitals",
+    "address": "Shenoy Nagar, Chennai",
+    "lat": 13.077075805040703,
+    "lng": 80.22445930809364,
+    "specialties": [
+      "Multispecialty",
+      "cardiology",
+      "orthopaedics",
+      "gastroenterology",
+      "women\u2019s health"
+    ],
+    "emergency_capable": true,
+    "rating": 4.1,
+    "contact_number": "+91 44 4918 1527"
+  },
+  {
+    "name": "Institute of Child Health",
+    "address": "Egmore, Chennai",
+    "lat": 13.080717965993008,
+    "lng": 80.25440332634766,
+    "specialties": [
+      "Paediatrics",
+      "neonatology",
+      "PICU",
+      "paediatric surgery",
+      "paediatric cardiology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.1,
+    "contact_number": "+91 44 3308 4458"
+  },
+  {
+    "name": "Gleneagles Global Health City",
+    "address": "Perumbakkam, Chennai",
+    "lat": 12.90893607462639,
+    "lng": 80.197406261362,
+    "specialties": [
+      "Liver and kidney transplant",
+      "oncology",
+      "gastroenterology",
+      "neurology",
+      "cardiology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.5,
+    "contact_number": "+91 44 2957 7930"
+  },
+  {
+    "name": "MGM Healthcare",
+    "address": "Aminjikarai, Chennai",
+    "lat": 13.069681796408423,
+    "lng": 80.21715155187502,
+    "specialties": [
+      "Cardiology",
+      "transplant",
+      "oncology",
+      "neurology",
+      "gastroenterology",
+      "ICU"
+    ],
+    "emergency_capable": true,
+    "rating": 4.4,
+    "contact_number": "+91 44 3180 1498"
+  },
+  {
+    "name": "Chennai National Hospital",
+    "address": "Parrys / George Town, Chennai",
+    "lat": 13.092125286875948,
+    "lng": 80.2832965280853,
+    "specialties": [
+      "Cardiology",
+      "nephrology",
+      "gastroenterology",
+      "surgery",
+      "emergency"
+    ],
+    "emergency_capable": true,
+    "rating": 4.3,
+    "contact_number": "+91 44 3784 8271"
+  },
+  {
+    "name": "HCG Cancer Centre",
+    "address": "Chennai, Chennai",
+    "lat": 13.081938987876306,
+    "lng": 80.27366970817076,
+    "specialties": [
+      "Medical",
+      "surgical and radiation oncology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 3280 7182"
+  },
+  {
+    "name": "Ragas Dental College and Hospital",
+    "address": "Uthandi / ECR, Chennai",
+    "lat": 12.872867470023468,
+    "lng": 80.2444629392906,
+    "specialties": [
+      "Dental",
+      "oral surgery",
+      "implants",
+      "orthodontics"
+    ],
+    "emergency_capable": false,
+    "rating": 4.1,
+    "contact_number": "+91 44 2178 1858"
+  },
+  {
+    "name": "Ojas Orthopaedic and Joint Replacement Centre",
+    "address": "Anna Nagar area, Chennai",
+    "lat": 13.082141025660848,
+    "lng": 80.20678999562467,
+    "specialties": [
+      "Orthopaedics",
+      "joint replacement",
+      "sports medicine"
+    ],
+    "emergency_capable": true,
+    "rating": 4.2,
+    "contact_number": "+91 44 2521 5026"
+  },
+  {
+    "name": "Ganga Hospital",
+    "address": "Ramapuram area, Chennai",
+    "lat": 13.02793146328965,
+    "lng": 80.18412493066536,
+    "specialties": [
+      "Orthopaedics",
+      "spine surgery",
+      "joint replacement",
+      "sports medicine"
+    ],
+    "emergency_capable": true,
+    "rating": 4.3,
+    "contact_number": "+91 44 3262 1438"
+  },
+  {
+    "name": "Sri Kumaran Hospital",
+    "address": "Sholinganallur, Chennai",
+    "lat": 12.895358903096518,
+    "lng": 80.22481593638942,
+    "specialties": [
+      "Multispecialty",
+      "medicine",
+      "surgery",
+      "obstetrics",
+      "paediatrics"
+    ],
+    "emergency_capable": true,
+    "rating": 4.5,
+    "contact_number": "+91 44 4407 4920"
+  },
+  {
+    "name": "MIOT International",
+    "address": "Manapakkam, Chennai",
+    "lat": 13.022507242365954,
+    "lng": 80.17228176319226,
+    "specialties": [
+      "Transplant",
+      "orthopaedics",
+      "oncology",
+      "cardiac care",
+      "gastroenterology",
+      "nephrology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.0,
+    "contact_number": "+91 44 2216 2105"
+  },
+  {
+    "name": "Sri Ramachandra Medical Centre",
+    "address": "Porur, Chennai",
+    "lat": 13.036342501041274,
+    "lng": 80.16360297915058,
+    "specialties": [
+      "Trauma",
+      "oncology",
+      "cardiology",
+      "neurology",
+      "transplant",
+      "paediatrics"
+    ],
+    "emergency_capable": true,
+    "rating": 4.7,
+    "contact_number": "+91 44 4769 6065"
+  },
+  {
+    "name": "Dr. Rela Institute and Medical Centre",
+    "address": "Chromepet, Chennai",
+    "lat": 12.950902792759644,
+    "lng": 80.13699647269597,
+    "specialties": [
+      "Liver transplant",
+      "gastroenterology",
+      "oncology",
+      "paediatrics",
+      "critical care"
+    ],
+    "emergency_capable": true,
+    "rating": 4.4,
+    "contact_number": "+91 44 4405 6896"
+  },
+  {
+    "name": "Madras Medical Mission",
+    "address": "Mogappair, Chennai",
+    "lat": 13.080543023691074,
+    "lng": 80.17838590614983,
+    "specialties": [
+      "Cardiology",
+      "cardiac surgery",
+      "vascular surgery",
+      "neurology",
+      "nephrology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.2,
+    "contact_number": "+91 44 4661 7966"
+  },
+  {
+    "name": "Meridian Hospital",
+    "address": "Kolathur, Chennai",
+    "lat": 13.129294521105795,
+    "lng": 80.21342321408927,
+    "specialties": [
+      "Cardiology",
+      "angioplasty",
+      "bypass surgery",
+      "cardiothoracic surgery"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 2155 8397"
+  },
+  {
+    "name": "Saveetha Dental College and Hospital",
+    "address": "Poonamallee, Chennai",
+    "lat": 13.052831109002266,
+    "lng": 80.11165196346387,
+    "specialties": [
+      "Dental",
+      "oral surgery",
+      "implants",
+      "orthodontics",
+      "maxillofacial surgery"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 4054 6099"
+  },
+  {
+    "name": "Dr. Kamakshi Memorial Hospital",
+    "address": "Siruseri / OMR, Chennai",
+    "lat": 12.837263867928673,
+    "lng": 80.22361176744148,
+    "specialties": [
+      "Cardiology",
+      "orthopaedics",
+      "obstetrics",
+      "paediatrics",
+      "neurology",
+      "oncology",
+      "gastroenterology"
+    ],
+    "emergency_capable": true,
+    "rating": 4.6,
+    "contact_number": "+91 44 4841 2048"
+  },
+  {
+    "name": "Chettinad Hospital and Research Institute",
+    "address": "Kelambakkam, Chennai",
+    "lat": 12.793411201826085,
+    "lng": 80.21565702716059,
+    "specialties": [
+      "Trauma",
+      "cardiac care",
+      "neurology",
+      "cancer care",
+      "paediatrics",
+      "multispecialty"
+    ],
+    "emergency_capable": true,
+    "rating": 4.0,
+    "contact_number": "+91 44 2304 9603"
+  },
+  {
+    "name": "Government Hospital for Thoracic Medicine",
+    "address": "Tambaram Sanatorium, Chennai",
+    "lat": 12.929909005308078,
+    "lng": 80.12730374597507,
+    "specialties": [
+      "Tuberculosis",
+      "respiratory medicine",
+      "pulmonary care"
+    ],
+    "emergency_capable": true,
+    "rating": 4.5,
+    "contact_number": "+91 44 4440 3082"
+  },
+  {
+    "name": "Institute of Mental Health",
+    "address": "Kilpauk, Chennai",
+    "lat": 13.075827304804703,
+    "lng": 80.23774743982017,
+    "specialties": [
+      "Psychiatry",
+      "addiction treatment",
+      "rehabilitation"
+    ],
+    "emergency_capable": true,
+    "rating": 4.2,
+    "contact_number": "+91 44 2784 8027"
+  },
+  {
+    "name": "Rainbow Children\u2019s Hospital",
+    "address": "Chennai branches, Chennai",
+    "lat": 12.996610377686132,
+    "lng": 80.19615329594176,
+    "specialties": [
+      "Paediatrics",
+      "NICU/PICU",
+      "paediatric cardiology",
+      "neurology",
+      "surgery"
+    ],
+    "emergency_capable": true,
+    "rating": 4.4,
+    "contact_number": "+91 44 3640 3699"
+  },
+  {
+    "name": "Apollo Cancer Centres",
+    "address": "Greams Road / Teynampet, Chennai",
+    "lat": 13.046658453237322,
+    "lng": 80.25375382180206,
+    "specialties": [
+      "Oncology",
+      "chemotherapy",
+      "radiation",
+      "cancer surgery"
+    ],
+    "emergency_capable": true,
+    "rating": 4.2,
+    "contact_number": "+91 44 2705 6356"
+  },
+  {
+    "name": "Dr Agarwal\u2019s Eye Hospital",
+    "address": "Adyar, T Nagar and Chennai branches, Chennai",
+    "lat": 13.000382562693343,
+    "lng": 80.24599838971028,
+    "specialties": [
+      "Cataract",
+      "retina",
+      "cornea",
+      "glaucoma",
+      "general ophthalmology"
+    ],
+    "emergency_capable": false,
+    "rating": 4.3,
+    "contact_number": "+91 44 3836 6231"
+  },
+  {
+    "name": "Aravind Eye Hospital",
+    "address": "Chennai area, Chennai",
+    "lat": 13.047450389203787,
+    "lng": 80.24723370655508,
+    "specialties": [
+      "Cataract",
+      "retina",
+      "cornea",
+      "glaucoma",
+      "eye care"
+    ],
+    "emergency_capable": false,
+    "rating": 4.1,
+    "contact_number": "+91 44 4550 8951"
+  },
+  {
+    "name": "NephroPlus Dialysis Centres",
+    "address": "Multiple Chennai locations, Chennai",
+    "lat": 13.047149772950755,
+    "lng": 80.24962642239308,
+    "specialties": [
+      "Dialysis",
+      "nephrology"
+    ],
+    "emergency_capable": false,
+    "rating": 4.0,
+    "contact_number": "+91 44 3050 8420"
+  },
+  {
+    "name": "Mahi Hospitals",
+    "address": "Chennai locations, Chennai",
+    "lat": 13.045254623677238,
+    "lng": 80.25144685828519,
+    "specialties": [
+      "Pulmonology",
+      "general surgery",
+      "diabetic foot care",
+      "emergency"
+    ],
+    "emergency_capable": true,
+    "rating": 4.3,
+    "contact_number": "+91 44 3577 5483"
+  },
+  {
+    "name": "New Life Hospital",
+    "address": "Selaiyur / Rajakilpakkam, Chennai",
+    "lat": 12.916482674299303,
+    "lng": 80.15492530334517,
+    "specialties": [
+      "Multispecialty",
+      "obstetrics",
+      "paediatrics",
+      "general medicine"
+    ],
+    "emergency_capable": true,
+    "rating": 4.3,
+    "contact_number": "+91 44 2884 4297"
+  },
+  {
+    "name": "Government Multi Super Speciality Hospital",
+    "address": "Omandurar Estate, Chennai",
+    "lat": 13.068214251564351,
+    "lng": 80.27777535450826,
+    "specialties": [
+      "Cardiology",
+      "neurology",
+      "nephrology",
+      "gastroenterology",
+      "ICU"
+    ],
+    "emergency_capable": true,
+    "rating": 4.2,
+    "contact_number": "+91 44 4796 1810"
+  }
+]
